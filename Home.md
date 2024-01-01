@@ -15,7 +15,7 @@ Every function/class is divided according to their category.
 **For example**: ```from csilibs.<category> import <function>, <class>```
 
 ## csilibs categories
-- assets
+- [assets](https://github.com/CSILinux/CSI-Libs/wiki/assets)
 - data
 - utils
 - config
