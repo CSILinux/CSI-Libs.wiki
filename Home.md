@@ -1,20 +1,20 @@
 Welcome to the CSI-Libs wiki!
 
-This python library is exclusively developed for assisting in CSI Linux tools development.
+This Python library is exclusively developed to assist in CSI Linux tools development.
 
 ## Installation
 
-Type the below command to download csilib python library in your computer
+To download the csilib Python library on your computer, execute the following command in your terminal:
 ```bash
 pip3 install git+https://github.com/CSILinux/CSI-Libs.git
 ```
 
-## Library naming convention
+## Library Naming Convention
 
-Every function/class is divided according to their category. 
-**For example**: ```from csilibs.<category> import <function>, <class>```
+Functions and classes are organized based on their category.
+**For example:** ```from csilibs.<category> import <function>, <class>```
 
-## csilibs categories
+## csilibs Categories
 - [assets](https://github.com/CSILinux/CSI-Libs/wiki/assets)
 - [data](https://github.com/CSILinux/CSI-Libs/wiki/data)
 - [utils](https://github.com/CSILinux/CSI-Libs/wiki/utils)
