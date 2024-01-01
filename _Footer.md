@@ -1,1 +1,1 @@
-Contact @PakCyberbot in case of any confusion!
+Contact <a href="https://github.com/PakCyberbot">@PakCyberbot</a> in case of any confusion!

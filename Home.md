@@ -14,7 +14,7 @@ pip3 install git+https://github.com/CSILinux/CSI-Libs.git
 Every function/class is divided according to their category. 
 **For example**: ```from csilibs.<category> import <function>, <class>```
 
-## csilib categories
+## csilibs categories
 - assets
 - data
 - utils
