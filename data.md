@@ -64,3 +64,27 @@ print(SitesUser.add_data(SitesUser.SITES_SOCIAL, site_data))
 You can add new site username data using ```add_data()``` function to the database by providing a dictionary with the same keys mentioned in the code above.
 
 ### apiKeys()
+This function facilitates interaction with the API keys file and handles its encryption.
+
+It takes two optional arguments: a password string and a data dictionary. It returns a tuple with a boolean indicating whether the file is encrypted and a dictionary containing API keys data.
+
+During a fresh installation of the pip library, only the JSON file is provided. If you provide a password to this function, the file will be encrypted.
+
+- If an encrypted file is present and a password is provided, it decrypts the file.
+- If no encrypted file is present, it encrypts the API keys if a password is provided. However, this operation does not return any data.
+- If no password is provided, it simply returns the data.
+- If the file is already encrypted and the 'data' dictionary argument is provided, it will overwrite the file with the data in JSON format.
+
+```python
+from csilibs.data import apiKeys
+# Only returns the empty API keys data
+print(apiKeys())
+
+# The first time a password is provided, it won't return any data. After that, a password must be provided to get the data.
+print(apiKeys('password123'))
+
+# To change the API key data
+dict_data = {'binaryedge_api': {'key': '', 'inTools': ['Recon-NG', 'Spiderfoot']}}
+
+print(apiKeys('password123',dict_data))
+```
