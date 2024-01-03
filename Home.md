@@ -16,11 +16,11 @@ Functions and classes are organized based on their category.
 
 ## csilibs Categories
 - [assets](https://github.com/CSILinux/CSI-Libs/wiki/assets)
-- [data](https://github.com/CSILinux/CSI-Libs/wiki/data)
-- [utils](https://github.com/CSILinux/CSI-Libs/wiki/utils)
-- [config](https://github.com/CSILinux/CSI-Libs/wiki/config)
-- [case](https://github.com/CSILinux/CSI-Libs/wiki/case)
-- [networking](https://github.com/CSILinux/CSI-Libs/wiki/networking)
-- [gui](https://github.com/CSILinux/CSI-Libs/wiki/gui)
 - [auth](https://github.com/CSILinux/CSI-Libs/wiki/auth)
+- [case](https://github.com/CSILinux/CSI-Libs/wiki/case)
+- [config](https://github.com/CSILinux/CSI-Libs/wiki/config)
 - [constants](https://github.com/CSILinux/CSI-Libs/wiki/constants)
+- [data](https://github.com/CSILinux/CSI-Libs/wiki/data)
+- [gui](https://github.com/CSILinux/CSI-Libs/wiki/gui)
+- [networking](https://github.com/CSILinux/CSI-Libs/wiki/networking)
+- [utils](https://github.com/CSILinux/CSI-Libs/wiki/utils)
