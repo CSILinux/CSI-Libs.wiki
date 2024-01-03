@@ -1,0 +1,1 @@
+No constants right now, you can add and update this wiki. Thanks
