@@ -19,7 +19,6 @@ This will print the location of the CSI Linux black-colored logo that comes with
 | CSI_ONION_TOR |<img src="https://raw.githubusercontent.com/CSILinux/CSI-Libs/main/csilibs/assets/images/csi_onion_tor.png" width=100>
 | CSILINUX_BLACK |<img src="https://raw.githubusercontent.com/CSILinux/CSI-Libs/main/csilibs/assets/images/csilinux_black.png" width=100>
 | CSILINUX_WHITE |<img src="https://raw.githubusercontent.com/CSILinux/CSI-Libs/main/csilibs/assets/images/csilinux_white.png" width=100>
-|
 
 Same preview for icons
 ### icons
@@ -39,12 +38,6 @@ Same preview for icons
 | LAPTOP |<img src="https://raw.githubusercontent.com/CSILinux/CSI-Libs/main/csilibs/assets/ui/laptop.png" width=100>
 | FILE_DOCX |<img src="https://raw.githubusercontent.com/CSILinux/CSI-Libs/main/csilibs/assets/ui/file_docx.png" width=100>
 | FILE_ODT |<img src="https://raw.githubusercontent.com/CSILinux/CSI-Libs/main/csilibs/assets/ui/file_odt.png" width=100>
-
-- PAGE
-- SITE
-- LAPTOP
-- FILE_DOCX
-- FILE_ODT
 
 
 More resources will be added over time.
